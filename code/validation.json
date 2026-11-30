@@ -1,0 +1,14 @@
+{
+  "schema": "passed",
+  "syntax_and_execution": "passed",
+  "execution_method": "Code cells sequentially executed in a fresh Python process, isolated working directory",
+  "code_cells": 6,
+  "python": "3.10.16",
+  "torch": "2.6.0+cu124",
+  "oneDNN_available": true,
+  "oneDNN_forward_backward_and_gradient_parity": true,
+  "recurrence_and_affine_code_unchanged": true,
+  "original_notebook_unchanged": true,
+  "privacy_check": "No private paths, corpora, checkpoints or identifying probe outputs",
+  "license": "CC-BY-SA-4.0; third-party notices retained"
+}
