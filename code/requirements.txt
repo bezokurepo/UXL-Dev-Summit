@@ -1,0 +1,4 @@
+# Reference version; requires a CPU build with oneDNN/MKLDNN support.
+torch==2.6.0
+# Interactive notebook frontend (not used by the numerical code itself).
+notebook>=7,<8
